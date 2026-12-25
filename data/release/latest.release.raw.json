@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 10596352,
       "digest": null,
-      "download_count": 488,
+      "download_count": 489,
       "created_at": "2024-03-23T02:41:33Z",
       "updated_at": "2024-03-23T02:41:38Z",
       "browser_download_url": "https://github.com/txthinking/nico/releases/download/v20240323/nico_linux_amd64"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 10390016,
       "digest": null,
-      "download_count": 57,
+      "download_count": 60,
       "created_at": "2024-03-23T02:42:33Z",
       "updated_at": "2024-03-23T02:42:42Z",
       "browser_download_url": "https://github.com/txthinking/nico/releases/download/v20240323/nico_windows_386.exe"
